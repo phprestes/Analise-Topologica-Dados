@@ -1,0 +1,11 @@
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.8
+scikit-learn>=1.4
+gudhi>=3.10
+ripser>=0.6
+persim>=0.3
+jupyterlab>=4.0
+nbformat>=5.9
+nbconvert>=7.0
+ipykernel>=6.29
